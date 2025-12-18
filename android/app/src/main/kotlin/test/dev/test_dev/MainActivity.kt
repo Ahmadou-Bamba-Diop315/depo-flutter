@@ -1,0 +1,5 @@
+package test.dev.test_dev
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
